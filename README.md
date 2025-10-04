@@ -1,6 +1,8 @@
-# ETF 가격 예측 시스템
+# ETF 가격 예측 시스템 v2
 
-TTM Squeeze Momentum과 Stochastic RSI 지표를 활용한 ETF 3개월 가격 예측 웹앱입니다.
+- TTM Squeeze Momentum과 Stochastic RSI 지표를 활용한 ETF 3개월 가격 예측 웹앱입니다.
+- Gemini API 키 호출 방식을 브라우저에서 사용자가 직접 입력하는 방식으로 바꿨어요.
+- Gemini API 키 가져오기: https://aistudio.google.com/api-keys
 
 ## 🚀 주요 기능
 
